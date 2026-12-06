@@ -118,7 +118,7 @@ test_env_required() {
   local out
   out=$(env -i PATH="$PATH" HOME="$HOME" docker compose -f "$DOCKER_COMPOSE_FILE" config 2>&1 || true)
   mv .env.bak .env
-  echo "$out" | grep -qiE "set in \.env|required|is not set" && return 0
+  echo "$out" | grep -iE "set in \.env|required|is not set" >/dev/null && return 0
   fail "expected a required-variable error from docker compose config"
 }
 
