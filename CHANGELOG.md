@@ -7,9 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Changed
-
-- **`ollama/ollama:0.40.25` moved to `ollama/ollama:0.40.26`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+_(no unreleased changes yet)_
 
 ## [2.0.35] - 2026-12-20
 
